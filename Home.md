@@ -6,7 +6,7 @@ Pleasant is just yet another Vim scheme. It is mainly inspired by [nord](https:/
 Pleasant tries to represent the pleasant color scheme of a nightly beach. The colors have been picked from basic color theory & tweaked using [Lab](https://www.wikiwand.com/en/CIELAB_color_space) to maintain proper luminosity & color difference. May not be as meticulously tweaked as [solarized](https://github.com/altercation/vim-colors-solarized).
 
 # Motivation
-To be honest, There's no particular reason as I still love [nord](https://github.com/arcticicestudio/nord-vim) & [gruvbox](https://github.com/morhetz/gruvbox). The main reason would be that, I wanted a calm color scheme  and for me calmness is beach particularly at night. As most of my productive work happens at night, Hence wanted to create a dark scheme on top.
+To be honest, There's no particular reason as I still love [nord](https://github.com/arcticicestudio/nord-vim) & [gruvbox](https://github.com/morhetz/gruvbox). The main reason would be that, I wanted a calm color scheme  and for me calmness is beach particularly at night. As most of my productive work happens at night, Hence wanted to create a dark scheme for the same purpose.
 
 I believe color schemes are should be as personal as our `vimrc`. Hence, I will be writing a medium post soon on the in-depth process on how the color scheme was built.
 
