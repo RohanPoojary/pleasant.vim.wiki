@@ -17,26 +17,26 @@ The palette just consists of 10 main colors.  The 5 background colors serve as h
 
 The main colors.
 
-* Foreground / White: `#BCC7D8`
-* Background / Black: `#1C2633`
-* Mud (Red): `#D57380`
-* Sand (Yellow): `#B2885C`
-* Sand Light (Orange): `#E49B4F`
-* Weeds (Green): `#8BB85F`
-* Ocean (deep blue): `#7196A1`
-* Ocean Light (Cyan): `#7DB2CE`
-* Pebble (Pink / Magenta): `#CE9EAB`
+* Foreground / White: `#BCC7D8`, `Lab: 80, 0,  -10`.
+* Background / Black: `#1C2633`, `Lab: 15, 0, -10`.
+* Mud (Red): `#D57380`, `Lab: 60, 40, 10`.
+* Sand (Yellow): `#B2885C`, `Lab: 60, 10, 30`.
+* Sand Light (Orange): `#E49B4F`, `Lab: 70, 20, 50`.
+* Weeds (Green): `#8BB85F`, `Lab: 70, -30, 40`.
+* Ocean (deep blue): `#7196A1`, `Lab: 60, -10, -10`.
+* Ocean Light (Cyan): `#7DB2CE`, `Lab: 70, 10, -20`.
+* Pebble (Pink / Magenta): `#CE9EAB`, `Lab: 70, 20, 0`.
 
 Mono chromes
-* Background-Light (Deep Grey): `#323B4A`
-* Background-Lighter (Grey): `#495262`
+* Background-Light (Deep Grey): `#323B4A`, `Lab: 25, 0, -10`.
+* Background-Lighter (Grey): `#495262`, `Lab: 35, 0, -10`.
 
 Color Backgrounds
-* Red Background: `#640623`
-* Orange Background: `#472900`
-* Yellow Background: `#552200`
-* Blue Background: `#2E2C4D`
-* Green Background: `#2E2C4D`
+* Red Background: `#640623`, `Lab: 20, 40, 10`.
+* Orange Background: `#472900`, `Lab: 20, 10, 30`.
+* Yellow Background: `#552200`, `Lab: 20, 20, 50`.
+* Blue Background: `#2E2C4D`, `Lab: 20, 10, -20`.
+* Green Background: `#2E2C4D`, `Lab: 20, -30, 40`.
 
 ***
 
@@ -47,8 +47,8 @@ Below are the points on which colors are assigned.
 * `Black` is used as Background color. Although this is blueish black.
 * `White` is used as Foreground color.
 * `Mud / Red` is used for `Keywords` & `Operators`, thereby giving a sense of the code structure.
-* `Sand / Deep Yellow` is used for `Strings`
-* `Sand Light / Orange` is the `Function name`. Hence serves as logical markers in a code.
+* `Sand / Deep Yellow` is used for `Strings`.
+* `Sand Light / Orange` is used for `Functions`. Hence serves as logical markers in a code.
 * `Weeds / Green` is used for special characters, Ex: `::` in Rust, `%s` in string placeholders, etc.
 * `Ocean / Deep Blue` is used for `Function Calls` & `Types`. This constitutes the majority of a code block apart from normal text.
 * `Ocean Light / Cyan` is used for builtin functions, macros, etc. Basically anything language level.
