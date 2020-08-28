@@ -3,6 +3,8 @@ Welcome to the pleasant.vim wiki!
 # Introduction
 Pleasant is just yet another Vim scheme. It is mainly inspired by [nord](https://github.com/arcticicestudio/nord-vim). Hence it has a darkish nord touch to it.
 
+
+
 Pleasant tries to represent the pleasant color scheme of a nightly beach. The colors have been picked from basic color theory & tweaked using [Lab](https://www.wikiwand.com/en/CIELAB_color_space) to maintain proper luminosity & color difference. May not be as meticulously tweaked as [solarized](https://github.com/altercation/vim-colors-solarized).
 
 # Motivation
@@ -33,8 +35,8 @@ Mono chromes
 
 Color Backgrounds
 * Red Background: `#640623`, `Lab: 20, 40, 10`.
-* Orange Background: `#472900`, `Lab: 20, 10, 30`.
-* Yellow Background: `#552200`, `Lab: 20, 20, 50`.
+* Orange Background: `#552200`, `Lab: 20, 20, 50`.
+* Yellow Background: `#472900`, `Lab: 20, 10, 30`.
 * Blue Background: `#2E2C4D`, `Lab: 20, 10, -20`.
 * Green Background: `#2E2C4D`, `Lab: 20, -30, 40`.
 
